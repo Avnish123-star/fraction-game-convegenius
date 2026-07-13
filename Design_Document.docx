@@ -1,0 +1,22 @@
+# GAME DESIGN DOCUMENT (GDD): INTERACTIVE FRACTION MODULE
+
+## 1. Executive Design Overview
+* **Project Name:** Interactive Fraction Game
+* **Target Objective:** To construct an active interactive system that assists foundational students in mapping numerical values to dynamic circular geometry visuals.
+* **Deployment Platforms:** Web-native standalone structures (HTML5 / CSS3 / JavaScript ES6 Engines).
+
+## 2. Structural Gameplay Mechanics
+* **Core Circle Representation:** The main engine breaks a circle canvas down into equal parts based strictly on the current level's denominator value.
+* **Shading Add Logic:** The system processes data inputs forward, finding the first unshaded piece and applying the high-vibrancy green shading material.
+* **Shading Subtraction Logic:** The logic functions backwards from the tail end of active elements, finding the last shaded piece and removing the color material down to a soft secondary mint green layout so students can track overall segment spacing cleanly.
+* **Procedural Curriculum Engine:** Upon initialization, the system dynamically generates a sequence of 120 unique levels with denominators bounded between 3 and 10, ensuring extensive curriculum coverage without manual data bloat.
+* **Isolated Validation Loops:** The evaluation matrix calculates three absolute conditional pathways: matching the target precisely triggers immediate success UI markers and a reward chime; returning to zero defaults to a neutral state; and any mismatched count triggers an immediate error message along with an isolated warning tone.
+
+## 3. Visual & Audio Systems Framework
+* **UI Layout Concept:** Clean, content-centric modern visual interface matching the exact layout structure of the provided design documentation blueprints.
+* **Color Theme Assets:** Shaded fields employ active green (#76e037), unshaded gaps use a subtle mint tint (#e2fcd2) for visibility, and completely reset wheels leverage baseline soft gray (#e6e6e6) for high visual clarity.
+* **Sound Isolation Logic:** The system integrates a dual-oscillator synthesizer engine using native browser Web Audio APIs. It separates audio streams completely: actions play a crisp retro chiptune click, wins trigger a fast 4-note ascending C-major arcade power-up chord, and mistakes fire a low, descending gritty sawtooth buzz without ever playing over one another.
+
+## 4. Technical Performance Optimizations
+* **Retina Canvas Scaling:** The canvas renders elements natively at 2x crisp resolutions (480x480) and uses responsive CSS transforms to scale down cleanly. This avoids pixelation and jagged arcs across modern high-density screens.
+* **Resource Footprint:** By removing external physical assets (.png images, .mp3 audio clips) and synthesizing both graphics and audio natively in code, the entire game footprint drops to a tiny ~10 Kilobytes. This guarantees instantaneous, lag-free loading on low-tier school networks and mobile devices.

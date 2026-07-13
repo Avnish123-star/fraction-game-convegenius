@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Fraction Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="level-indicator" id="level-text">Level 1</div>
+        <div class="instruction">Create this fraction</div>
+        
+        <div class="fraction-display">
+            <div class="numerator" id="target-numerator">2</div>
+            <div class="fraction-bar"></div>
+            <div class="denominator" id="target-denominator">6</div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="fractionCanvas" width="480" height="480"></canvas>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="btn-remove">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Piece
+            </button>
+            <button class="btn" id="btn-add">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Piece
+            </button>
+        </div>
+
+        <div class="feedback" id="feedback-msg"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+:root {
+    --primary: #34a8f4;
+    --primary-hover: #1b8cd8;
+    --bg-light: #fdfdfd;
+    --text-dark: #333333;
+    --shaded-color: #76e037;
+    --unshaded-color: #e2fcd2;
+    --empty-color: #e6e6e6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    background: var(--bg-light);
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.instruction {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.fraction-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.numerator {
+    font-size: 38px;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1;
+}
+
+.fraction-bar {
+    width: 45px;
+    height: 5px;
+    background-color: var(--primary);
+    border-radius: 2px;
+    margin: 4px 0;
+}
+
+.denominator {
+    font-size: 38px;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1;
+}
+
+.canvas-container {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin-bottom: 30px;
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.controls {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.2s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(52, 168, 244, 0.2);
+    flex: 1;
+    justify-content: center;
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.feedback {
+    height: 24px;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 5px;
+    transition: opacity 0.3s;
+    opacity: 0;
+}
+
+.feedback.success {
+    color: #4caf50;
+    opacity: 1;
+}
+
+.feedback.error {
+    color: #f44336;
+    opacity: 1;
+}
+
+.level-indicator {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #888;
+}
